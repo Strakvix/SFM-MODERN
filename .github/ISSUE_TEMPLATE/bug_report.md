@@ -2,7 +2,7 @@
 name: Bug report
 about: Report bugs and unexpected behavior in SFM Modern.
 title: "[BUG]"
-labels: bug
+labels: bug, enhancement
 assignees: ''
 type: Bug
 
