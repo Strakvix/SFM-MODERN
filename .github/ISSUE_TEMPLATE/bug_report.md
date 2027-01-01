@@ -8,7 +8,7 @@ type: Bug
 
 ---
 
-*Bug Description
+Bug Description
 
 Describe the bug clearly and explain what happened.
 
